@@ -1,0 +1,8 @@
+# confidential hackathon data: never commit
+ArteDrink_Data/
+data_clean*/
+*.csv
+*.parquet
+*.xlsx
+*.pdf
+*.png
