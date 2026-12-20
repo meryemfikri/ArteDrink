@@ -1,0 +1,12 @@
+# Full pipeline + platform. Tested with Python 3.13 (needs 3.11 or newer).
+streamlit==1.68.0
+plotly==7.2.0
+pandas==3.0.5
+numpy==2.5.3
+pyarrow==26.0.1
+scikit-learn==1.10.0
+lightgbm==4.7.0
+statsmodels==0.15.0
+pyfixest==0.70.1
+shap==0.54.1
+matplotlib==3.11.2

@@ -1,0 +1,8 @@
+# Platform only (to open the app on results someone else rebuilt). Python 3.11 or newer.
+streamlit==1.68.0
+plotly==7.2.0
+pandas==3.0.5
+numpy==2.5.3
+pyarrow==26.0.1
+scikit-learn==1.10.0
+lightgbm==4.7.0

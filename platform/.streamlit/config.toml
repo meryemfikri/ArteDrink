@@ -1,0 +1,44 @@
+# Light look shared with the deck (final/v3/STYLE-v3.md): white, blue scale from mist to navy, turquoise second accent.
+[theme]
+base = "light"
+primaryColor = "#1D4ED8"
+backgroundColor = "#FFFFFF"
+secondaryBackgroundColor = "#F8FAFC"
+textColor = "#111827"
+linkColor = "#1D4ED8"
+borderColor = "#E5E7EB"
+showWidgetBorder = true
+baseRadius = "6px"
+buttonRadius = "6px"
+font = "Geist, Inter, -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif"
+headingFont = "Geist, Inter, -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif"
+codeFont = "'Geist Mono', ui-monospace, Menlo, monospace"
+headingFontWeights = [600, 600, 600, 600, 600, 600]
+greenColor = "#0EA5A4"
+redColor = "#64748B"
+yellowColor = "#3B82F6"
+
+[[theme.fontFaces]]
+family = "Geist"
+url = "app/static/Geist-Variable.woff2"
+weight = "100 900"
+style = "normal"
+
+[[theme.fontFaces]]
+family = "Geist Mono"
+url = "app/static/GeistMono-Variable.woff2"
+weight = "100 900"
+style = "normal"
+
+[client]
+toolbarMode = "minimal"
+showSidebarNavigation = false
+
+[server]
+headless = true
+runOnSave = false
+enableStaticServing = true
+address = "localhost"   # keep the confidential case data on this machine
+
+[browser]
+gatherUsageStats = false

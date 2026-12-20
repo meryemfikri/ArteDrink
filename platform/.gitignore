@@ -1,0 +1,15 @@
+# Case data and anything derived from it: never in git
+outputs/
+data/
+*.csv
+*.parquet
+*.xlsx
+*.xls
+*.zip
+# Python / tools
+__pycache__/
+*.pyc
+.venv/
+venv/
+.ipynb_checkpoints/
+.DS_Store
