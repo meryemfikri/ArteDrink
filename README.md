@@ -10,7 +10,7 @@ Code only. The data is confidential and is not in this repository. All money is 
 |---|---|
 | `notebooks/` | The data cleaning and the baseline study |
 | `platform/` | The end-to-end pipeline and the Streamlit decision platform (Explore, Prove, Decide & Act) |
-| `docs/` | `ArteDrink_presentation.pdf`: the pitch presentation. `ArteDrink_KPI_dictionary.xlsx`: definition, formula, source columns, assumptions, limits and action of each KPI |
+| `docs/` | `ArteDrink_presentation.pdf`: the pitch presentation. `platform_demo.mp4`: a 48-second walk through the platform. `ArteDrink_KPI_dictionary.xlsx`: definition, formula, source columns, assumptions, limits and action of each KPI |
 
 ### Notebooks
 
